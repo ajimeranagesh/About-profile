@@ -1,20 +1,21 @@
-### 👋 Hi, I’m a Nagesh Ajmeera Data Analyst
-
-Data Analyst skilled in SQL, Snowflake, Power BI, Python, and Excel, specializing in ETL, data modeling, KPI dashboards, and BI reporting. This GitHub features real-world analytics projects focused on business insights and scalable reporting solutions.
-
-
-<h3 align="center">A Data Analyst | SQL • Power BI • Python • Excel ETL Data Modeling</h3>
-
-- 🌱 I’m currently learning ****Advanced SQL, Power BI DAX, Snowflake, Python for Analytics****
-
-- I’m looking to collaborate on ****Data Analysis, BI Dashboards, and SQL Projects****
-
-- 💬 Ask me about **Data Analyst | Snowflake | SQL | Power BI | Python | Excel | Data Modeling • ETL • Dashboards | BI & Reporting**
-
-- 📫 How to reach me **ajimeranagesh@gmail.com**
-
-- ⚡ Fun fact ****I enjoy turning raw data into business insights ****
+# 💫 About Me:
+Data Analyst | Snowflake | SQL | Power BI | Python | Excel | Data Modeling • ETL • Dashboards | BI & Reporting
 
 
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ajmeranagesh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ajimeranagesh@gmail.com) 
 
+# 💻 Tech Stack:
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=ajimeranagesh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=ajimeranagesh&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ajimeranagesh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=ajimeranagesh&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+---
+[![](https://komarev.com/ghpvc/?username=ajimeranagesh&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
